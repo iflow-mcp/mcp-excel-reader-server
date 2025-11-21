@@ -1,5 +1,5 @@
 [project]
-name = "excel-reader-server"
+name = "iflow-mcp_excel-reader-server"
 version = "0.1.0"
 description = "MCP server for reading Excel files"
 requires-python = ">=3.10"
@@ -15,4 +15,6 @@ build-backend = "hatchling.build"
 [project.scripts]
 excel-reader-server = "excel_reader_server:main"
 
+[tool.hatch.build.targets.wheel]
+packages = ["src/excel_reader_server"]
 
